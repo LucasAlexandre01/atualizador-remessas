@@ -1,4 +1,4 @@
 {
-  "payload": "{\"emitido_em\": \"2026-12-01T15:06:34\", \"mensagem\": \"Licenca suspensa. Fale com o administrador.\", \"mensagem_expiracao\": \"Licenca suspensa. Fale com o administrador.\", \"status\": \"bloqueado\"}",
-  "assinatura": "7lpzmGRlhwgWIEIPbmwWsTv5VO6rmltQw5Tfx5KSkJrB7JW+h8cg15jqjOhhrDbdKBTMnfhnDhFqNyxKzpJ2DQ=="
+  "payload": "{\"emitido_em\": \"2026-12-01T15:12:29\", \"status\": \"ativo\"}",
+  "assinatura": "8VOlsg+J4Ncn4x8m87xb3L2BYvUreMDfJSi6UAa/o0h9CWVbgZ8GKgLJjeKiY3ALdUBTqBouuaOC9kboHC29Aw=="
 }
